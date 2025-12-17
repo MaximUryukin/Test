@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RootNamespace>Beko_Deep_Picture</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Resources\image.png" />
+    <None Remove="Resources\Untitled.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Beko.Logger.FileLogger" Version="8.0.1" />
+    <PackageReference Include="Beko.OpcUa" Version="8.2.1" />
+    <PackageReference Include="Beko.Scanners.Ip" Version="8.1.0" />
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="6.1.3" />
+    <PackageReference Include="System.Data.SqlClient" Version="4.9.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Resources\image.png" />
+    <Resource Include="Resources\Untitled.png" />
+  </ItemGroup>
+
+</Project>
